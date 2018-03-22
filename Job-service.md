@@ -3,7 +3,7 @@
 # Introduction
 
 The web site (hereafter called "client") needs to perform these functions:
-* create a job (after a user has uploaded a file)
+* [create a job](#Create-a-job) (after a user has uploaded a file)
 * get a list of the user's jobs
 * get all of the information for a specific job
 
