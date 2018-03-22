@@ -18,4 +18,4 @@ JobService will be implemented as one or more [Lambda functions](https://aws.ama
 
 [Amazon API Gateway](https://aws.amazon.com/api-gatewa) provides an interface that maps URIs to lambda functions in a RESTlike manner. The web site will use these URLs to send and request data.
 
-![](https://drive.google.com/file/d/14DoaZT5UHcjzip_ilb8PsWjoA-ms-jtK/view?usp=sharing)
+![](https://drive.google.com/thumbnail?id=14DoaZT5UHcjzip_ilb8PsWjoA-ms-jtK&sz=w580-h250)
