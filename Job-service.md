@@ -3,8 +3,8 @@
 # Introduction
 
 The web site (hereafter called "client") needs to perform these functions:
-* [create a job](#Create-a-job) (after a user has uploaded a file)
-* get a list of the user's jobs
+* [create a job](#create-a-job) (after a user has uploaded a file)
+* [get a list](#list-jobs) of the user's jobs
 * get all of the information for a specific job
 
 This document describes a set of APIs, collectively referred to as JobService until we come up with a better name, that the client can use to get the information it needs.
@@ -54,3 +54,38 @@ API response:
   "jobid": "19384292"
 }
 ```
+
+## List jobs
+
+This API retrieves all jobs associated with a user. The main use case is for the client to display a table of the user's jobs with columns for ID, status, etc. 
+
+### Input data
+
+* userid: the user's ID (goes in the URL)
+
+#### Output data
+
+A list of jobs with the following attributes:
+
+* jobid
+* status
+* createdDate
+
+
+![](https://drive.google.com/thumbnail?id=19WhFMac5vqRZBCSgbR-RRPLw6HdnZMFg&sz=w580-h250)
+
+### Example
+
+TBD
+
+## Get a job
+
+### Input data
+
+* job ID (in the URL)
+
+### Output data
+
+* 
+
+![](https://drive.google.com/thumbnail?id=1NeQuJEUiE5J34QKThdzO-O6xUorpTFEg&sz=w580-h250)
